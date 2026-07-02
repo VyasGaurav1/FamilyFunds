@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FamilyFunds</string>
+    <string name="title_activity_main">FamilyFunds</string>
+    <string name="package_name">com.familyfunds.app</string>
+    <string name="custom_url_scheme">com.familyfunds.app</string>
+</resources>
